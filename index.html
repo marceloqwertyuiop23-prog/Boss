@@ -699,10 +699,12 @@
         <button class="cat-tab" data-filter="estofos" type="button">Estofos</button>
         <button class="cat-tab" data-filter="pintura" type="button">Pintura</button>
         <button class="cat-tab" data-filter="protecao" type="button">Cera &amp; Cerâmica</button>
-        <button class="cat-tab" data-filter="outros" type="button">Outros</button>
+        <button class="cat-tab" data-filter="signature" type="button">Pack Signature</button>
+        <button class="cat-tab" data-filter="outros" type="button">Outros Serviços</button>
+        <button class="cat-tab" data-filter="pele-repair" type="button">Restauro em Pele</button>
       </div>
 
-      <!-- LAVAGENS -->
+      <!-- 1. LAVAGENS -->
       <section class="cat-section" data-cat="lavagens">
         <h2 class="section-pill">Lavagens</h2>
 
@@ -725,7 +727,6 @@
             <div class="card-price">A partir de 35 €</div>
           </div>
           <div class="card-details">
-            <p>Para clientes novos, o recomendado é a <strong>Lavagem Premium</strong>.</p>
             <ul>
               <li>Pré-lavagem e lavagem exterior com espuma ativa</li>
               <li>Aspiração interior e limpeza rápida de superfícies</li>
@@ -782,7 +783,7 @@
         </div>
       </section>
 
-      <!-- ESTOFOS -->
+      <!-- 2. ESTOFOS -->
       <section class="cat-section" data-cat="estofos">
         <h2 class="section-pill">Estofos &amp; Interiores</h2>
 
@@ -802,15 +803,15 @@
         <div class="service-card" data-id="estofos-tecido">
           <div class="card-top">
             <div>
-              <div class="card-title">Limpeza Profunda de Estofos (Tecido)</div>
-              <div class="card-sub">Extração a quente, remoção de nódoas e odores.</div>
+              <div class="card-title">Limpeza Profunda de Estofos em Tecido e Tapetes (5 lugares)</div>
+              <div class="card-sub">Higienização profunda com extração de nódoas.</div>
               <span class="badge">Requer Lavagem Premium</span>
             </div>
-            <div class="card-price" id="price-estofos">Desde 60 €</div>
+            <div class="card-price" id="price-estofos">A partir de 60 €</div>
           </div>
           <div class="card-details">
             <ul>
-              <li>Aspiração e escovagem técnica dos tecidos</li>
+              <li>Aspiração e escovagem técnica dos tecidos e tapetes</li>
               <li>Injeção/extração profunda com produtos específicos</li>
               <li>Desodorização e secagem controlada</li>
             </ul>
@@ -824,11 +825,11 @@
         <div class="service-card" data-id="estofos-pele">
           <div class="card-top">
             <div>
-              <div class="card-title">Estofos em Pele e Hidratação</div>
+              <div class="card-title">Limpeza de Estofos em Pele e Hidratação</div>
               <div class="card-sub">Limpeza delicada + nutrição da pele.</div>
               <span class="badge">Requer Lavagem Premium</span>
             </div>
-            <div class="card-price" id="price-pele">Desde 60 €</div>
+            <div class="card-price" id="price-pele">A partir de 45 €</div>
           </div>
           <div class="card-details">
             <ul>
@@ -844,7 +845,7 @@
         </div>
       </section>
 
-      <!-- PINTURA -->
+      <!-- 3. PINTURA -->
       <section class="cat-section" data-cat="pintura">
         <h2 class="section-pill">Correção &amp; Proteção de Pintura</h2>
 
@@ -852,7 +853,7 @@
           <div class="card-top">
             <div>
               <div class="card-title">Tratamento &amp; Correção de Pintura</div>
-              <div class="card-sub">Polimento técnico para remover riscos e devolver brilho espelhado.</div>
+              <div class="card-sub">Polimento técnico para remover riscos sem hologramas.</div>
             </div>
             <div class="card-price">A partir de 150 €</div>
           </div>
@@ -868,6 +869,80 @@
             <button class="select-btn" data-select="correcao-pintura" type="button">Selecionar</button>
           </div>
         </div>
+      </section>
+
+      <!-- 4. CERA & CERÂMICA (antes do Pack Signature) -->
+      <section class="cat-section" data-cat="protecao">
+        <h2 class="section-pill">Cera &amp; Cerâmica</h2>
+
+        <div class="service-card" data-id="protecao-sintetica">
+          <div class="card-top">
+            <div>
+              <div class="card-title">Extra Proteção Sintética (durabilidade até 3-6 meses)</div>
+              <div class="card-sub">Camada protetora extra e efeito hidrofóbico.</div>
+            </div>
+            <div class="card-price">A partir de 25 €</div>
+          </div>
+          <div class="card-details">
+            <ul>
+              <li>Preparação da superfície para máxima aderência</li>
+              <li>Aplicação de cera/selante sintético de alto brilho</li>
+              <li>Repelência à água e proteção UV até 3-6 meses</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button class="details-toggle" type="button">Ver o que inclui ▾</button>
+            <button class="select-btn" data-select="protecao-sintetica" type="button">Selecionar</button>
+          </div>
+        </div>
+
+        <div class="service-card" data-id="protecao-ceramica">
+          <div class="card-top">
+            <div>
+              <div class="card-title">Proteção Cerâmica</div>
+              <div class="card-sub">Proteção máxima de longa duração.</div>
+            </div>
+            <div class="card-price">A partir de 450 €</div>
+          </div>
+          <div class="card-details">
+            <ul>
+              <li>Preparação técnica e descontaminação da pintura</li>
+              <li>Revestimento cerâmico de alta resistência</li>
+              <li>Efeito espelho e repelência extrema</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button class="details-toggle" type="button">Ver o que inclui ▾</button>
+            <button class="select-btn" data-select="protecao-ceramica" type="button">Selecionar</button>
+          </div>
+        </div>
+
+        <div class="service-card" data-id="ceramica-carros-novos">
+          <div class="card-top">
+            <div>
+              <div class="card-title">Proteção Cerâmica — Carros Novos</div>
+              <div class="card-sub">Selagem e proteção cerâmica dedicada a viaturas novas.</div>
+              <span class="badge">Condição especial</span>
+            </div>
+            <div class="card-price">A partir de 380 €</div>
+          </div>
+          <div class="card-details">
+            <ul>
+              <li>Lavagem técnica e descontaminação suave</li>
+              <li>Realce de brilho inicial sem desgaste excessivo</li>
+              <li>Proteção cerâmica de longa duração</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button class="details-toggle" type="button">Ver o que inclui ▾</button>
+            <button class="select-btn" data-select="ceramica-carros-novos" type="button">Selecionar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PACK SIGNATURE -->
+      <section class="cat-section" data-cat="signature">
+        <h2 class="section-pill">Pack Signature</h2>
 
         <div class="service-card" data-id="pack-signature">
           <div class="card-top">
@@ -891,78 +966,121 @@
         </div>
       </section>
 
-      <!-- CERA & CERÂMICA -->
-      <section class="cat-section" data-cat="protecao">
-        <h2 class="section-pill">Cera &amp; Cerâmica</h2>
+      <!-- 6. OUTROS SERVIÇOS -->
+      <section class="cat-section" data-cat="outros">
+        <h2 class="section-pill">Outros Serviços</h2>
 
-        <div class="service-card" data-id="cera-carnauba">
+        <div class="service-card" data-id="plasticos-exteriores">
           <div class="card-top">
             <div>
-              <div class="card-title">Aplicação de Cera Premium</div>
-              <div class="card-sub">Brilho quente, toque suave e repelência à água.</div>
+              <div class="card-title">Hidratação dos plásticos exteriores</div>
+              <div class="card-sub">Nutrição e acabamento protetor para plásticos externos.</div>
             </div>
-            <div class="card-price">Sob orçamento</div>
+            <div class="card-price">5 €</div>
           </div>
           <div class="card-details">
             <ul>
-              <li>Preparação da superfície para máxima aderência</li>
-              <li>Aplicação de cera de carnaúba/selante de alto brilho</li>
-              <li>Proteção contra raios UV e sujidade ligeira</li>
+              <li>Limpeza e condicionamento de frisos e plásticos</li>
+              <li>Recuperação do tom acetinado e proteção UV</li>
             </ul>
           </div>
           <div class="card-actions">
             <button class="details-toggle" type="button">Ver o que inclui ▾</button>
-            <button class="select-btn" data-select="cera-carnauba" type="button">Selecionar</button>
+            <button class="select-btn" data-select="plasticos-exteriores" type="button">Selecionar</button>
           </div>
         </div>
 
-        <div class="service-card" data-id="coating-ceramico">
+        <div class="service-card" data-id="motor">
           <div class="card-top">
             <div>
-              <div class="card-title">Revestimento Cerâmico (Coating)</div>
-              <div class="card-sub">Proteção hidrofóbica de longa duração e brilho extremo.</div>
+              <div class="card-title">Limpeza do compartimento do motor</div>
+              <div class="card-sub">Limpeza técnica e condicionamento seguro do cofre do motor.</div>
             </div>
-            <div class="card-price">Sob orçamento</div>
+            <div class="card-price">25 €</div>
           </div>
           <div class="card-details">
             <ul>
-              <li>Preparação técnica da pintura antes da aplicação</li>
-              <li>Camada protetora resistente a químicos e raios UV</li>
-              <li>Efeito espelho e lavagens muito mais fáceis</li>
+              <li>Desengorduramento controlado e pincelagem detalhada</li>
+              <li>Acabamento protetor sem resíduos gordurosos</li>
             </ul>
           </div>
           <div class="card-actions">
             <button class="details-toggle" type="button">Ver o que inclui ▾</button>
-            <button class="select-btn" data-select="coating-ceramico" type="button">Selecionar</button>
+            <button class="select-btn" data-select="motor" type="button">Selecionar</button>
+          </div>
+        </div>
+
+        <div class="service-card" data-id="ozono">
+          <div class="card-top">
+            <div>
+              <div class="card-title">Desinfeção com Ozono</div>
+              <div class="card-sub">Eliminação de odores, bactérias e fungos no habitáculo.</div>
+            </div>
+            <div class="card-price">10 €</div>
+          </div>
+          <div class="card-details">
+            <ul>
+              <li>Ciclo de ozonização interior e condutas de ar</li>
+              <li>Ambiente mais fresco e higienizado</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button class="details-toggle" type="button">Ver o que inclui ▾</button>
+            <button class="select-btn" data-select="ozono" type="button">Selecionar</button>
+          </div>
+        </div>
+
+        <div class="service-card" data-id="restauro-oticas">
+          <div class="card-top">
+            <div>
+              <div class="card-title">Restauro de óticas</div>
+              <div class="card-sub">Recuperação da transparência e proteção UV.</div>
+            </div>
+            <div class="card-price">Sob consulta</div>
+          </div>
+          <div class="card-details">
+            <ul>
+              <li>Lixagem técnica, polimento e selagem protetora</li>
+              <li>Melhoria da visibilidade noturna e estética</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button class="details-toggle" type="button">Ver o que inclui ▾</button>
+            <button class="select-btn" data-select="restauro-oticas" type="button">Selecionar</button>
           </div>
         </div>
       </section>
 
-      <!-- OUTROS -->
-      <section class="cat-section" data-cat="outros">
-        <h2 class="section-pill">Outros Serviços</h2>
+      <!-- 7. RESTAURO INTERIOR EM PELE -->
+      <section class="cat-section" data-cat="pele-repair">
+        <h2 class="section-pill">Restauro Interior em Pele</h2>
 
-        <div class="service-card" data-id="farois">
+        <div class="service-card" data-id="restauro-pele-interior">
           <div class="card-top">
             <div>
-              <div class="card-title">Restauro de Faróis / Óticas</div>
-              <div class="card-sub">Recuperação da transparência e proteção UV.</div>
+              <div class="card-title">Pack Restauro Interior em Pele</div>
+              <div class="card-sub">Reparação e recuperação de desgaste, fissuras e cor em pele.</div>
+              <span class="badge">Avaliação presencial / fotos</span>
             </div>
             <div class="card-price">Sob orçamento</div>
           </div>
           <div class="card-details">
-            <p>Lixagem técnica multi-etapas, polimento e selagem protetora UV para devolver claridade e segurança.</p>
+            <ul>
+              <li>Análise do estado da pele (bancos, volantes, apoios)</li>
+              <li>Tratamento corretivo de zonas gastas ou riscadas</li>
+              <li>Acabamento e proteção final</li>
+            </ul>
           </div>
           <div class="card-actions">
             <button class="details-toggle" type="button">Ver o que inclui ▾</button>
-            <button class="select-btn" data-select="farois" type="button">Selecionar</button>
+            <button class="select-btn" data-select="restauro-pele-interior" type="button">Selecionar</button>
           </div>
         </div>
       </section>
 
       <!-- Dados do cliente -->
       <section class="form-card">
-        <h3>Dados para Marcação</h3>
+        <h3>Os Teus Dados</h3>
         <div class="field">
           <label for="customer-name">O teu Nome</label>
           <input id="customer-name" type="text" placeholder="Ex.: João Silva" />
@@ -982,7 +1100,7 @@
   <div class="bottom-bar">
     <div class="bottom-inner">
       <div class="bottom-meta">
-        <span class="bottom-count" id="bottom-count">0 serviço(s)</span>
+        <span class="bottom-count" id="bottom-count">0 SERVIÇO(S)</span>
         <span class="bottom-total" id="bottom-total">Estimativa: A partir de 0 €</span>
       </div>
       <div class="bottom-actions">
@@ -1024,23 +1142,33 @@
       premium: { pequeno: 50, medio: 60, grande: 75 },
       'gloss-protect': { pequeno: 85, medio: 95, grande: 115 },
       'correcao-pintura': 150,
+      'protecao-sintetica': 25,
+      'protecao-ceramica': 450,
+      'ceramica-carros-novos': 380,
       'pack-signature': 275,
-      'cera-carnauba': null,
-      'coating-ceramico': null,
-      farois: null
+      'plasticos-exteriores': 5,
+      motor: 25,
+      ozono: 10,
+      'restauro-oticas': null,
+      'restauro-pele-interior': null
     };
 
     const NAMES = {
       manutencao: 'Lavagem de Manutenção',
       premium: 'Lavagem Premium',
       'gloss-protect': 'Gloss & Protect',
-      'estofos-tecido': 'Limpeza Profunda de Estofos (Tecido)',
-      'estofos-pele': 'Estofos em Pele e Hidratação',
+      'estofos-tecido': 'Limpeza Profunda de Estofos em Tecido e Tapetes (5 lugares)',
+      'estofos-pele': 'Limpeza de Estofos em Pele e Hidratação',
       'correcao-pintura': 'Tratamento & Correção de Pintura',
+      'protecao-sintetica': 'Extra Proteção Sintética (durabilidade até 3-6 meses)',
+      'protecao-ceramica': 'Proteção Cerâmica',
+      'ceramica-carros-novos': 'Proteção Cerâmica — Carros Novos',
       'pack-signature': 'Pack Signature',
-      'cera-carnauba': 'Aplicação de Cera Premium',
-      'coating-ceramico': 'Revestimento Cerâmico (Coating)',
-      farois: 'Restauro de Faróis / Óticas'
+      'plasticos-exteriores': 'Hidratação dos plásticos exteriores',
+      motor: 'Limpeza do compartimento do motor',
+      ozono: 'Desinfeção com Ozono',
+      'restauro-oticas': 'Restauro de óticas',
+      'restauro-pele-interior': 'Pack Restauro Interior em Pele'
     };
 
     function showToast(msg) {
@@ -1052,10 +1180,15 @@
     }
 
     function getServicePrice(id) {
-      if (id === 'estofos-tecido' || id === 'estofos-pele') {
+      if (id === 'estofos-tecido') {
         if (state.seats === '2') return 40;
         if (state.seats === '5') return 60;
-        return null; // Sob orçamento
+        return null;
+      }
+      if (id === 'estofos-pele') {
+        if (state.seats === '2') return 35;
+        if (state.seats === '5') return 45;
+        return null;
       }
       const p = PRICES[id];
       return p !== null && typeof p === 'object' ? p[state.size] : p;
@@ -1065,9 +1198,10 @@
       document.getElementById('price-premium').textContent = `A partir de ${PRICES.premium[state.size]} €`;
       document.getElementById('price-gloss').textContent = `A partir de ${PRICES['gloss-protect'][state.size]} €`;
 
-      const seatText = state.seats === '2' ? 'Desde 40 €' : state.seats === '5' ? 'Desde 60 €' : 'Sob orçamento';
-      document.getElementById('price-estofos').textContent = seatText;
-      document.getElementById('price-pele').textContent = seatText;
+      const tecidoText = state.seats === '2' ? 'A partir de 40 €' : state.seats === '5' ? 'A partir de 60 €' : 'Sob consulta';
+      const peleText = state.seats === '2' ? 'A partir de 35 €' : state.seats === '5' ? 'A partir de 45 €' : 'Sob consulta';
+      document.getElementById('price-estofos').textContent = tecidoText;
+      document.getElementById('price-pele').textContent = peleText;
 
       document.querySelectorAll('.service-card').forEach(card => {
         const id = card.dataset.id;
@@ -1090,9 +1224,9 @@
       });
 
       document.getElementById('header-cart-text').textContent = `Carrinho (${count})`;
-      document.getElementById('bottom-count').textContent = `${count} serviço(s)`;
+      document.getElementById('bottom-count').textContent = `${count} SERVIÇO(S)`;
       document.getElementById('bottom-total').textContent = hasQuote
-        ? `Estimativa: ${total} € + Orçamento`
+        ? `Estimativa: ${total} € + Sob consulta`
         : `Estimativa: A partir de ${total} €`;
     }
 
@@ -1124,7 +1258,7 @@
       const name = document.getElementById('customer-name').value.trim() || '(não indicado)';
       const car = document.getElementById('customer-car').value.trim() || '(não indicado)';
       const sizeLabel = { pequeno: 'Pequeno', medio: 'Médio', grande: 'Grande' }[state.size];
-      const seatsLabel = state.seats === '2' ? '2 lugares' : state.seats === '5' ? '5 lugares' : '+ (Sob orçamento)';
+      const seatsLabel = state.seats === '2' ? '2 lugares' : state.seats === '5' ? '5 lugares' : '+ (Sob consulta)';
 
       const lines = [
         'Olá Boss of the Gloss! Gostaria de pedir marcação:',
@@ -1148,7 +1282,7 @@
           const p = getServicePrice(id);
           if (p === null) {
             hasQuote = true;
-            lines.push(`- ${NAMES[id]} (Sob orçamento)`);
+            lines.push(`- ${NAMES[id]} (Sob consulta)`);
           } else {
             total += p;
             lines.push(`- ${NAMES[id]} (A partir de ${p} €)`);
@@ -1157,7 +1291,7 @@
       }
 
       lines.push('');
-      lines.push(hasQuote ? `Estimativa: ${total} € + Orçamento` : `Estimativa total: A partir de ${total} €`);
+      lines.push(hasQuote ? `Estimativa: ${total} € + Sob consulta` : `Estimativa total: A partir de ${total} €`);
       lines.push('', 'Vou enviar agora fotos do interior e exterior da viatura para confirmação.');
       return lines.join('\n');
     }
@@ -1171,7 +1305,7 @@
       let html = '';
       state.selected.forEach(id => {
         const p = getServicePrice(id);
-        const priceTxt = p === null ? 'Sob orçamento' : `Desde ${p} €`;
+        const priceTxt = p === null ? 'Sob consulta' : `A partir de ${p} €`;
         html += `<div class="summary-item">
           <span><strong>${NAMES[id]}</strong></span>
           <span>${priceTxt}</span>
